@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Section</title>
+    <meta name="description" content="Short, unique description of web page. Often used as the snippet shown in search results. About 120 characters is ideal.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+
+        .hero-page {
+            @apply m-0;
+        }
+
+        .hero {
+            @apply flex w-full items-center px-6 py-20;
+            @apply md:px-12 md:py-28;
+        }
+
+        .hero-content {
+            @apply mx-auto w-full max-w-5xl min-w-0;
+        }
+
+        .hero h1 {
+            @apply max-w-4xl text-4xl font-bold leading-tight;
+            @apply tracking-tight md:text-6xl;
+            overflow-wrap: anywhere;
+        }
+
+        .hero h2 {
+            @apply mt-6 max-w-3xl text-lg leading-relaxed;
+            @apply md:mt-8 md:text-2xl;
+            overflow-wrap: anywhere;
+        }
+
+        /* Light appearance */
+        .hero-light {
+            @apply bg-slate-50;
+        }
+
+        .hero-light h1 {
+            @apply text-slate-900;
+        }
+
+        .hero-light h2 {
+            @apply text-slate-700;
+        }
+
+        /* Dark appearance */
+        .hero-dark {
+            @apply bg-slate-900;
+        }
+
+        .hero-dark h1 {
+            @apply text-slate-50;
+        }
+
+        .hero-dark h2 {
+            @apply text-slate-300;
+        }
+
+        /* Centre alignment */
+        .hero-centre h1,
+        .hero-centre h2 {
+            @apply mx-auto text-center;
+        }
+
+        /* Optional minimum height */
+        .hero-min-height {
+            @apply min-h-[480px] md:min-h-[85vh];
+        }
+
+        /* Ensure hidden headings occupy no space */
+        .hero h2[hidden] {
+            display: none !important;
+        }
+
+    
+    </style>
+</head>
+
+<body class="hero-page">
+
+    <header class="hero hero-light hero-min-height">
+        <div class="hero-content">
+            <h1>Lorem ipsum dolor sit amet</h1>
+            <h2>Consectetur adipiscing elit. Integer vitae libero ac risus egestas placerat.</h2>
+        </div>
+    </header>
+
+</body>
+</html>

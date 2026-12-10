@@ -15,15 +15,19 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet">
 
-    <!-- Icons -->
+    <!-- Line Awesome Icons -->
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/line-awesome@1.3.0/dist/line-awesome/css/line-awesome.min.css">
 
+    <!-- Preload hero image -->
+
+    <link rel="preload" href="assets/videos/hero-still.jpg" as="image">
+
     <style>
 
-        /* General styling */
+        /* GENERAL STYLING */
 
         * {
             box-sizing: border-box;
@@ -37,11 +41,12 @@
 
         body {
             font-family: 'Playfair Display', serif;
-            color: #222;
-            line-height: 1.7;
+            color: #000000;
+            background-color: #ffffff;
+            line-height: 1.6;
         }
 
-        /* Hero video */
+        /* HERO BLOCK */
 
         header {
             position: relative;
@@ -50,8 +55,11 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background-color: #222;
             isolation: isolate;
+            background-color: #222222;
+            background-image: url('assets/videos/hero-still.jpg');
+            background-size: cover;
+            background-position: center;
         }
 
         header video {
@@ -68,80 +76,92 @@
             content: "";
             position: absolute;
             inset: 0;
-            background: rgba(0, 0, 0, 0.4);
+            background-color: rgba(0, 0, 0, 0.35);
             pointer-events: none;
         }
 
         .hero-text {
             position: relative;
             z-index: 1;
-            color: white;
+            color: #ffffff;
             text-align: center;
             padding: 30px;
         }
 
         header h1 {
-            font-size: clamp(40px, 8vw, 100px);
-            line-height: 1.2;
+            font-size: clamp(42px, 8vw, 110px);
+            font-weight: 700;
+            line-height: 1.1;
             margin-bottom: 20px;
         }
 
         header h2 {
-            font-size: clamp(22px, 3vw, 36px);
+            font-size: clamp(24px, 4vw, 58px);
             font-weight: 400;
+            line-height: 1.2;
+            max-width: 850px;
+            margin: 0 auto;
         }
 
-        /* Content sections */
+        /* CONTENT SECTIONS */
 
         section {
-            padding: 60px 8%;
+            padding: 65px 8%;
         }
 
         section h2 {
-            font-size: clamp(32px, 4vw, 48px);
-            line-height: 1.3;
-            margin-bottom: 20px;
+            font-size: clamp(32px, 4vw, 52px);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 24px;
         }
 
         section p {
-            font-size: 21px;
-            margin-bottom: 20px;
+            font-size: clamp(17px, 1.65vw, 22px);
+            line-height: 1.6;
+            margin-bottom: 22px;
         }
 
-        /* Background colours */
+        /* BACKGROUND COLOURS */
 
         .bg-green-700 {
-            background-color: #15803d;
-            color: white;
+            background-color: #0f6455;
+            color: #ffffff;
         }
 
         .bg-gray-100 {
-            background-color: #f3f4f6;
+            background-color: #e7ecef;
         }
 
         .bg-white {
             background-color: #ffffff;
         }
 
-        /* Single column layout */
+        /* SINGLE-COLUMN LAYOUT */
 
         .container-text {
-            max-width: 900px;
+            width: 100%;
+            max-width: 800px;
             margin: 0 auto;
         }
 
-        /* Deckhead */
+        /* INTRODUCTION SECTION */
 
         .deckhead {
             text-align: center;
         }
 
-        /* Internal hyperlinks */
+        .deckhead p {
+            margin-bottom: 0;
+        }
+
+        /* INTERNAL HYPERLINKS */
 
         .deckhead a {
-            color: white;
-            font-weight: bold;
+            color: #ffffff;
             text-decoration: underline;
+            text-underline-offset: 3px;
+            font-weight: 700;
             cursor: pointer;
             pointer-events: auto;
         }
@@ -151,7 +171,7 @@
         }
 
         .deckhead a:focus-visible {
-            outline: 2px solid white;
+            outline: 2px solid #ffffff;
             outline-offset: 3px;
         }
 
@@ -159,49 +179,109 @@
             scroll-margin-top: 20px;
         }
 
-        /* Product sections */
-
-        .product img {
-            display: block;
-            width: 100%;
-            height: auto;
-            margin: 25px 0;
-        }
+        /* PRODUCT SECTIONS */
 
         .product h2 {
             text-align: left;
         }
 
-        /* Happy Customers */
+        .product figure {
+            margin: 22px 0;
+        }
+
+        .product img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* SHOP THE COLLECTION BUTTONS */
+
+        .shop-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 26px;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            margin-top: 5px;
+            transition: background-color 0.2s ease;
+        }
+
+        .shop-button:hover {
+            background-color: #333333;
+            color: #ffffff;
+        }
+
+        .shop-button:focus-visible {
+            outline: 2px solid #000000;
+            outline-offset: 4px;
+        }
+
+        /* HAPPY CUSTOMERS */
 
         .customers {
             text-align: center;
         }
 
+        .customers h2 {
+            margin-bottom: 10px;
+        }
+
+        .customers .intro-text {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: clamp(22px, 3vw, 32px);
+            line-height: 1.3;
+        }
+
         .four-columns {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 30px;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 35px;
             max-width: 1300px;
             margin: 40px auto 0;
         }
 
         .four-columns i {
+            display: inline-block;
             font-size: 65px;
-            color: white;
+            color: #ffffff;
             margin-bottom: 15px;
         }
 
         .four-columns h3 {
-            font-size: 25px;
-            margin-bottom: 15px;
+            font-size: clamp(19px, 2vw, 25px);
+            line-height: 1.3;
+            margin-bottom: 10px;
         }
 
         .four-columns p {
-            font-size: 18px;
+            font-size: 17px;
+            line-height: 1.5;
+            margin-bottom: 0;
         }
 
-        /* Responsive layout */
+        /* DESKTOP LAYOUT */
+
+        @media (min-width: 1024px) {
+
+            .product .container-text,
+            .deckhead .container-text {
+                width: 60%;
+            }
+
+        }
+
+        /* TABLET LAYOUT */
 
         @media (max-width: 900px) {
 
@@ -211,7 +291,17 @@
 
         }
 
+        /* MOBILE LAYOUT */
+
         @media (max-width: 600px) {
+
+            header {
+                min-height: 70vh;
+            }
+
+            .hero-text {
+                padding: 20px;
+            }
 
             section {
                 padding: 40px 6%;
@@ -223,22 +313,45 @@
 
             .four-columns {
                 grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .four-columns i {
+                font-size: 55px;
+            }
+
+        }
+
+        /* ACCESSIBILITY */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            .shop-button {
+                transition: none;
             }
 
         }
 
     </style>
 
+    <!-- Subhan Ali 78243 -->
 </head>
 
 <body>
+    <div style="display:block;position:relative;box-sizing:border-box;width:100%;margin:0;padding:8px 16px;background:#ffffff;color:#111111;font:16px/1.5 Arial,sans-serif;text-align:left;">// Subhan Ali 78243//</div>
+
 
     <!-- HERO BLOCK -->
 
     <header>
 
         <video autoplay loop muted playsinline
-            poster="assets/videos/hero-still.jpg">
+            poster="assets/videos/hero-still.jpg"
+            aria-hidden="true">
 
             <source src="assets/videos/hero-video.mp4"
                 type="video/mp4">
@@ -313,6 +426,13 @@
                     to enhance your visibility at an event.
                 </p>
 
+                <button class="shop-button" type="button"
+                    onclick="alert('The Hats collection is coming soon.')">
+
+                    Shop the Collection
+
+                </button>
+
             </div>
 
         </section>
@@ -347,6 +467,13 @@
                     to find something you love in our collection.
                 </p>
 
+                <button class="shop-button" type="button"
+                    onclick="alert('The Scarves collection is coming soon.')">
+
+                    Shop the Collection
+
+                </button>
+
             </div>
 
         </section>
@@ -364,7 +491,7 @@
                     Be unique. Check out our vast collection of
                     t-shirts ethically sourced from independent
                     artists from around the globe. We offer the
-                    highest t-shirts on the Internet.
+                    highest-quality t-shirts on the Internet.
                 </p>
 
                 <figure>
@@ -380,6 +507,13 @@
                     designs across dozens of different product types –
                     you are guaranteed to find something you love!
                 </p>
+
+                <button class="shop-button" type="button"
+                    onclick="alert('The T-shirts collection is coming soon.')">
+
+                    Shop the Collection
+
+                </button>
 
             </div>
 
@@ -417,6 +551,13 @@
                     with confidence!
                 </p>
 
+                <button class="shop-button" type="button"
+                    onclick="alert('The Footwear collection is coming soon.')">
+
+                    Shop the Collection
+
+                </button>
+
             </div>
 
         </section>
@@ -428,14 +569,14 @@
 
             <h2 id="customers">Happy Customers</h2>
 
-            <p>
+            <p class="intro-text">
                 Over half of Super Snazzy customers are repeat
                 purchasers.
             </p>
 
             <div class="four-columns">
 
-                <!-- COLUMN 1 -->
+                <!-- COLUMN 1: FAST DELIVERY -->
 
                 <div>
 
@@ -451,7 +592,7 @@
                 </div>
 
 
-                <!-- COLUMN 2 -->
+                <!-- COLUMN 2: LOWEST PRICES -->
 
                 <div>
 
@@ -467,7 +608,7 @@
                 </div>
 
 
-                <!-- COLUMN 3 -->
+                <!-- COLUMN 3: EASY RETURNS -->
 
                 <div>
 
@@ -483,7 +624,7 @@
                 </div>
 
 
-                <!-- COLUMN 4 -->
+                <!-- COLUMN 4: WE LISTEN -->
 
                 <div>
 

@@ -2,53 +2,121 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sample Web Page Title</title>
-    <meta name="description" content="Sample web page description goes here.">
-
-	<!-- Preload large image -->
-
-	<!-- Stylesheets -->
-    <link rel="stylesheet" href="https://lunevedy.com/assets/2.0/css/lunevedy.min.css" />
-    <link rel="stylesheet" href="assets/css/custom.css" />
-
-	<!-- Google Fonts -->
-
-
-    <!-- Font Awesome 6 icons. Delete if not using. -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Line Awesome thin icons. Delete if not using. -->
-    <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
-
-
+    <title>Subhan Ali 78243 | Portfolio Project | Snazzy Crypto Wallet</title>
+    <meta name="description" content="Discover a fictional cryptocurrency wallet, social trading platform and online learning centre.">
+    <!-- Subhan Ali 78243 -->
+    <link rel="preload" href="assets/img/crypto-wallet-hero-image.jpg" as="image">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&amp;display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        body { margin: 0; font-family: 'Outfit', sans-serif; color: white; }
+        header { min-height: clamp(350px, 43vw, 680px); background: linear-gradient(#0005,#0005), url('assets/img/crypto-wallet-hero-image.jpg') center/cover no-repeat; padding: 48px 6%; }
+        header h1 { font-size: clamp(2.6rem, 5.3vw, 5rem); line-height: 1.15; font-weight: 400; margin-bottom: .5em; }
+        header h2 { font-size: clamp(1.25rem, 2.8vw, 2.7rem); line-height: 1.3; font-weight: 400; }
+        section { padding: clamp(48px, 6vw, 100px) 10.5%; }
+        section h2 { font-size: clamp(1.8rem, 3.2vw, 3.1rem); line-height: 1.2; margin-bottom: .5em; }
+        section p, section li { font-size: clamp(1rem, 1.65vw, 1.5rem); line-height: 1.5; }
+        section p + p { margin-top: .9em; }
+        .deckhead { max-width: 880px; margin: auto; }
+        .eyebrow { font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: .35em; margin-bottom: 1.8em; }
+        .split { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(24px, 7vw, 110px); align-items: center; max-width: 1440px; margin: auto; }
+        .split img { width: 100%; height: auto; display: block; }
+        .split ul { list-style: disc; padding-left: 1.4em; margin-top: .8em; }
+        .split li + li { margin-top: .35em; }
+        .reverse .copy { order: 2; }
+        .reverse .media { order: 1; }
+        iframe { width: 100%; aspect-ratio: 16/9; border: 0; display: block; }
+        .video-link { color: #bfdbfe; text-decoration: underline; font-size: 1rem; display: inline-block; margin-top: .65em; }
+        .features { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.5rem; max-width: 1300px; margin: 3rem auto 0; }
+        .features svg { width: clamp(70px,8vw,130px); height: auto; color: #93c5fd; margin: 0 auto 1.2rem; }
+        .features h3 { font-size: clamp(1.25rem,2vw,1.9rem); margin-bottom: .4em; }
+        .features p { font-size: clamp(1rem,1.4vw,1.25rem); }
+        @media (max-width: 767px) {
+            section { padding: 48px 7%; }
+            .split, .features { grid-template-columns: 1fr; }
+            .reverse .copy, .reverse .media { order: initial; }
+            .features { gap: 3rem; }
+        }
+    </style>
 </head>
+<body class="bg-slate-700">
+    <div style="display:block;position:relative;box-sizing:border-box;width:100%;margin:0;padding:8px 16px;background:#ffffff;color:#111111;font:16px/1.5 Arial,sans-serif;text-align:left;">// Subhan Ali 78243//</div>
 
-
-<body>
-
-    <!-- menu and 'hero block' header -->
-    <nav></nav>
-    <header></header>
-
-    <!-- main content with sections -->
+    <header class="flex flex-col items-center justify-center text-center">
+        <h1>Snazzy Crypto Wallet</h1>
+        <h2>Send, receive and exchange 100+ cryptocurrencies with ease.</h2>
+    </header>
     <main>
-
-        <!-- replace these empty sections with your own or delete them. -->
-        <section></section>
-        <section></section>
-        <section></section>
-        <section></section>
-        <section></section>
-        <section></section>
-
+        <section class="bg-slate-700 text-center section-selector-1">
+            <div class="deckhead">
+                <p class="eyebrow">Our Mission</p>
+                <h2>Crypto with Confidence</h2>
+                <p>Our easy-to-use trading platform brings digital asset tools to newcomers and experienced investors alike.</p>
+                <p>Explore a community of investors and discover new ways to manage different digital assets.</p>
+            </div>
+        </section>
+        <section class="bg-slate-800 section-selector-2">
+            <div class="split">
+                <div class="copy">
+                    <h2>Browser-based wallet</h2>
+                    <p>Access your wallet from the browser without needing extra extensions. Manage your digital assets with security in mind.</p>
+                    <p>Transfer assets from your trading account into your wallet for convenient access.</p>
+                    <ul>
+                        <li>Support for over 100 digital currencies</li>
+                        <li>Multi-signature security and two-factor authentication</li>
+                        <li>Exchange-backed asset recovery features</li>
+                    </ul>
+                </div>
+                <figure class="media"><img src="assets/img/wallet.jpg" alt="Cryptocurrency wallet interface" loading="lazy"></figure>
+            </div>
+        </section>
+        <section class="bg-slate-700 section-selector-3 reverse">
+            <div class="split">
+                <div class="copy">
+                    <h2>Social trading platform</h2>
+                    <p>Connect with investors worldwide and exchange ideas and trading strategies.</p>
+                    <p>Explore how copy trading works and learn from other members of the investing community.</p>
+                </div>
+                <figure class="media"><img src="assets/img/copy_trader.png" alt="Social trading platform example" loading="lazy"></figure>
+            </div>
+        </section>
+        <section class="bg-slate-800 section-selector-4">
+            <div class="split">
+                <div class="copy">
+                    <h2>Snazzy Academy</h2>
+                    <p>Visit our learning centre to explore the basics of cryptocurrency trading and investing.</p>
+                    <p>Discover how digital currencies and mining work, and why people are interested in this technology.</p>
+                    <p>Find introductory answers in the video.</p>
+                </div>
+                <div class="media">
+                    <iframe src="https://www.youtube.com/embed/K8qYdD1sC7w" title="Crypto.com beginner guide" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <a class="video-link" href="https://www.youtube.com/watch?v=K8qYdD1sC7w" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                </div>
+            </div>
+        </section>
+        <section class="bg-slate-700 text-center section-selector-5">
+            <h2>Trade with peace of mind</h2>
+            <div class="features">
+                <article>
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="32" cy="13" rx="24" ry="9"/><path d="M8 13v38c0 12 48 12 48 0V13M8 25c0 12 48 12 48 0M8 38c0 12 48 12 48 0"/></svg>
+                    <h3>Secure Storage</h3>
+                    <p>Offline storage helps safeguard digital assets.</p>
+                </article>
+                <article>
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="27" width="40" height="32" rx="5"/><path d="M20 27V16a12 12 0 0 1 24 0v11M32 40v8"/></svg>
+                    <h3>Protected by Insurance</h3>
+                    <p>Our fictional service illustrates insurance protection for eligible cash balances.</p>
+                </article>
+                <article>
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="27"/><path d="M43 18a15 15 0 1 0 0 28M16 28h20M16 36h17"/></svg>
+                    <h3>Multi-currency</h3>
+                    <p>Explore a range of widely used digital currencies.</p>
+                </article>
+            </div>
+        </section>
     </main>
-
-    <!-- footer -->
-    <footer></footer>
-
-    <script src="https://lunevedy.com/assets/js/lunevedy.js"></script>
-
 </body>
 </html>

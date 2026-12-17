@@ -1,0 +1,64 @@
+/* Front-End Development CA3 | Subhan Ali 78243
+   Brand palette: navy, warm gold, crisp white.
+   Keeps all original CA2 Tailwind layouts and functionality. */
+:root {--navy:#10273d;--navy2:#18354c;--gold:#e7bc70;--gold-hover:#f2d6a5;--paper:#f4f7fa;--white:#ffffff;--ink:#172a3d;--muted:#536779;--line:#e1e9f0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif!important;background:var(--white)!important;color:var(--ink)!important;margin:0;}
+h1,h2,h3,h4,h5,h6{font-family:'Outfit',sans-serif!important;letter-spacing:-.025em;}
+/* Student identification stays visible, but integrated with the navigation. */
+.student-strip{background:var(--navy)!important;color:#f6e8cd!important;padding:5px 7%!important;text-align:right!important;font:500 11px/1.5 'Inter',sans-serif!important;letter-spacing:.06em;}
+/* Header, navigation, brand */
+.site-nav,.bg-slate-900.site-nav{background:var(--navy)!important;color:#fff!important;}
+.site-nav img,.site-nav-logo img{width:200px!important;height:40px!important;object-fit:contain;max-width:100%;}
+.site-nav a:not(.site-nav-button):not([class*='bg-sky-300']){color:#eaf1f6!important;}
+.site-nav a[aria-current='page']:not([class*='bg-sky-300']){color:var(--gold)!important;}
+.site-nav a:hover{color:var(--gold)!important;}
+.site-nav-toggle{color:#fff!important;}
+.site-nav-menu{list-style:none;}
+/* Clean light editorial hero on Home, Portfolio, Contact and Store */
+header.bg-sky-950,header.hero.bg-sky-950{background:var(--paper)!important;color:var(--ink)!important;}
+header.bg-sky-950 h1,header.hero h1{color:var(--navy)!important;}
+header.bg-sky-950 h2,header.hero h2{color:var(--muted)!important;}
+header .text-sky-300{color:var(--navy)!important;}
+header .text-slate-300{color:var(--muted)!important;}
+/* Inner page main areas */
+main{background:#fff!important;color:var(--ink)!important;}
+main .text-sky-300{color:#115a74!important;}
+main .text-slate-300{color:var(--muted)!important;}
+main .text-white{color:var(--ink)!important;}
+main .bg-slate-800{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 12px 30px rgba(16,39,61,.07);}
+main article{transition:transform .2s ease, box-shadow .2s ease;}
+main article:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(16,39,61,.12)!important;}
+/* Consistent buttons */
+.bg-sky-300,.bg-amber-200,.site-nav-button,.four-col-button{background:var(--gold)!important;color:var(--navy)!important;}
+.text-slate-900,.text-sky-900{color:var(--navy)!important;}
+.border-sky-300{border-color:var(--gold)!important;}
+.hover\:bg-sky-500:hover,.hover\:bg-amber-100:hover{background:var(--gold-hover)!important;}
+/* Crisp, natural half-width photograph in home hero */
+.hero-photo{width:100%;height:auto;max-height:520px;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 24px 48px rgba(16,39,61,.17);}
+/* Footer stays dark like navigation */
+footer,footer.bg-sky-950,.site-footer{background:var(--navy)!important;color:#eaf1f6!important;}
+footer p,footer .text-slate-300,footer .text-slate-200,footer .text-white{color:#eaf1f6!important;}
+footer a,footer .text-sky-300{color:var(--gold)!important;}
+/* Contact inputs */
+input,textarea,select{color:var(--ink)!important;background:#fff!important;border:1px solid #bdcad6!important;}
+input:focus,textarea:focus{border-color:#115a74!important;}
+/* Store has its own Tailwind component CSS; these rules preserve its layout while harmonising colours */
+section.four-col{background:var(--white)!important;color:var(--ink)!important;}
+section.four-col .text-slate-200,section.four-col .text-white{color:var(--muted)!important;}
+section.four-col article.four-col-card{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 10px 24px rgba(16,39,61,.08)!important;}
+section.four-col article.four-col-card h2,section.four-col article.four-col-card h3{color:var(--navy)!important;}
+section.four-col article.four-col-card p{color:var(--muted)!important;}
+/* 404 page only */
+.error-page{min-height:100vh;display:flex;flex-direction:column;background:#fff!important;}
+.error-page main{flex:1;display:grid;place-items:center;text-align:center;padding:70px 20px;background:var(--paper)!important;}
+.error-page main h1{font-size:clamp(86px,16vw,160px);color:var(--navy)!important;margin:0;line-height:1;}
+.error-page main h2{font-size:clamp(26px,4vw,46px);color:var(--ink)!important;margin:20px 0;}
+.error-page main p{max-width:670px;line-height:1.75;color:var(--muted)!important;margin:0 auto 15px;}
+.error-page nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:var(--navy);padding:19px 7%;}
+.error-page nav a{color:#fff;text-decoration:none;}
+.error-page nav a:hover{color:var(--gold);}
+.error-page nav .links{display:flex;gap:22px;flex-wrap:wrap;}
+.error-page footer{padding:30px;text-align:center;}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #b87e22!important;outline-offset:3px;}
+@media(max-width:700px){.site-nav img,.site-nav-logo img{width:170px!important;height:34px!important;}.student-strip{text-align:center!important;}header.bg-sky-950{padding-top:48px!important;padding-bottom:48px!important;}.hero-photo{aspect-ratio:5/4;max-height:360px;}.error-page nav .links{gap:12px;}}

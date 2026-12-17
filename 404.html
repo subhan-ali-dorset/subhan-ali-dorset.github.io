@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Subhan Ali 78243 -->
+
+    <title>404 | Page Not Found | Subhan Ali</title>
+    <meta name="description" content="Page not found on the portfolio website of Subhan Ali.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/assets/img/favicons/site.webmanifest">
+
+    <style>
+        :root {
+            --navy: #10273D;
+            --navy-light: #18354C;
+            --gold: #E7BC70;
+            --white: #FFFFFF;
+            --light: #F4F7FA;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: 'Inter', Arial, sans-serif;
+            background: var(--light);
+            color: var(--navy);
+        }
+
+        .student-id {
+            padding: 6px 6%;
+            background: var(--white);
+            color: var(--navy);
+            font-size: 13px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            padding: 20px 6%;
+            background: var(--navy);
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .brand svg {
+            display: block;
+            width: 200px;
+            height: 40px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 75px 20px;
+            background: var(--light);
+        }
+
+        .error-content {
+            max-width: 720px;
+            text-align: center;
+        }
+
+        .error-code {
+            margin: 0;
+            font-family: 'Outfit', Arial, sans-serif;
+            font-size: clamp(110px, 20vw, 190px);
+            font-weight: 800;
+            line-height: 1;
+            color: var(--navy);
+        }
+
+        .error-content h2 {
+            margin: 16px 0;
+            font-family: 'Outfit', Arial, sans-serif;
+            font-size: clamp(30px, 5vw, 46px);
+            color: var(--navy);
+        }
+
+        .error-content p {
+            margin: 0 auto 30px;
+            max-width: 580px;
+            color: #475569;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .home-button {
+            display: inline-block;
+            padding: 16px 30px;
+            background: var(--gold);
+            color: var(--navy);
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            transition: background 0.2s ease;
+        }
+
+        .home-button:hover {
+            background: #F1CC8E;
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 35px 6%;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 10px 0;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            margin: 18px 0;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 4px;
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+                padding: 22px 5%;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            main {
+                padding: 60px 20px;
+            }
+
+            .error-content p {
+                font-size: 16px;
+            }
+
+            footer {
+                padding: 30px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="student-id">
+        // Subhan Ali 78243//
+    </div>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="/" class="brand" aria-label="Subhan Ali homepage">
+
+                <!-- Embedded personal logo: works without external image files -->
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 600 120"
+                     role="img"
+                     aria-labelledby="brand-title">
+
+                    <title id="brand-title">Subhan Ali personal brand logo</title>
+
+                    <rect x="3" y="9" width="102" height="102"
+                          rx="18" fill="#E7BC70"/>
+
+                    <text x="54" y="79"
+                          text-anchor="middle"
+                          font-family="Arial, sans-serif"
+                          font-size="47"
+                          font-weight="800"
+                          fill="#10273D">SA</text>
+
+                    <text x="126" y="78"
+                          font-family="Arial, sans-serif"
+                          font-size="54"
+                          font-weight="800"
+                          fill="#FFFFFF">SUBHAN ALI</text>
+                </svg>
+
+            </a>
+
+            <div class="nav-links">
+                <a href="/">HOME</a>
+                <a href="/portfolio/">PORTFOLIO</a>
+                <a href="/store/">STORE</a>
+                <a href="/contact/">CONTACT</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="error-content">
+
+            <h1 class="error-code">404</h1>
+
+            <h2>Page not found</h2>
+
+            <p>
+                Sorry, the page you are looking for might have
+                been moved, deleted, or is temporarily unavailable.
+                You can return to the homepage and continue exploring
+                my portfolio.
+            </p>
+
+            <a class="home-button" href="/">
+                Return to homepage
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+
+        <p><strong>Subhan Ali</strong> | Front-End Developer</p>
+
+        <div class="footer-links">
+            <a href="/">Home</a>
+            <a href="/portfolio/">Portfolio</a>
+            <a href="/store/">Store</a>
+            <a href="/contact/">Contact</a>
+            <a href="/privacy.html">Legal &amp; Privacy</a>
+        </div>
+
+        <p>Copyright &copy; 2026 Subhan Ali. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
